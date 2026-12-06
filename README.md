@@ -17,7 +17,7 @@ Cifras al 28/11/2026, calculadas con la mediana nacional de venta al público.
 | Diésel B5 S-50 | 14.50 | 25.00 | **+72.4 %** | 25.80 (octubre) |
 
 - **El salto fue en marzo.** En un solo mes el precio subió 33 % en gasohol regular, 30 % en premium y 41 % en diésel.
-- **Las regiones subieron distinto.** En gasohol regular subieron más Arequipa (+55 %), Cusco (+54 %) y Junín (+53 %), y menos Piura y Tacna (cerca de +44 %). En diésel, Madre de Dios subió 83 %. En noviembre, la brecha entre el departamento más caro y el más barato fue de S/ 1.80 en gasohol regular y S/ 2.73 en diésel.
+- **Las regiones subieron distinto.** En gasohol regular subieron más Arequipa (+55 %), Cusco (+54 %) y Junín (+53 %), y menos Piura (+43 %) y Tacna (+44 %). En diésel, Madre de Dios subió 83 %. En noviembre, la brecha entre el departamento más caro y el más barato fue de S/ 1.80 en gasohol regular y S/ 2.73 en diésel.
 - **Hubo coincidencia con el petróleo, sin que eso pruebe causalidad.** Entre enero y octubre el WTI subió 65 % (US$ 59.88 a 98.93) y el precio local, entre 57 % y 78 %. Ambos saltaron en marzo (WTI +42 %), pero el WTI tocó su máximo en mayo y el precio local siguió subiendo hasta octubre.
 
 ## Dashboard
@@ -31,10 +31,27 @@ El dashboard (`dashboard/precios_combustibles.pbix`) tiene cuatro páginas y un 
 | **Contexto externo** | Cómo se compara la variación mensual del precio local con la del petróleo WTI |
 | **Hallazgos** | Conclusiones y límites del análisis |
 
-![Panorama](dashboard/capturas/01_panorama.png)
-![Regional](dashboard/capturas/02_regional.png)
-![Contexto externo](dashboard/capturas/03_contexto_externo.png)
-![Hallazgos](dashboard/capturas/04_hallazgos.png)
+### Panorama
+
+| Gasohol regular | Gasohol premium | Diésel B5 S-50 |
+|---|---|---|
+| ![Panorama, gasohol regular](dashboard/capturas/01_panorama_Gasohol_Regular.jpg) | ![Panorama, gasohol premium](dashboard/capturas/01_panorama_Gasohol_Premium.jpg) | ![Panorama, diésel B5 S-50](dashboard/capturas/01_panorama_diesel.jpg) |
+
+### Regional
+
+| Gasohol regular | Gasohol premium | Diésel B5 S-50 |
+|---|---|---|
+| ![Regional, gasohol regular](dashboard/capturas/02_regional_Gasohol_Regular.jpg) | ![Regional, gasohol premium](dashboard/capturas/02_regional_Gasohol_Premium.jpg) | ![Regional, diésel B5 S-50](dashboard/capturas/02_regional_diesel.jpg) |
+
+### Contexto externo
+
+| Gasohol regular | Gasohol premium | Diésel B5 S-50 |
+|---|---|---|
+| ![Contexto externo, gasohol regular](dashboard/capturas/03_contexto_externo_Gasohol_Regular.jpg) | ![Contexto externo, gasohol premium](dashboard/capturas/03_contexto_externo_Gasohol_Premium.jpg) | ![Contexto externo, diésel B5 S-50](dashboard/capturas/03_contexto_externo_diesel.jpg) |
+
+### Hallazgos
+
+![Hallazgos y límites](dashboard/capturas/04_hallazgos.jpg)
 
 ## Datos
 
@@ -45,7 +62,7 @@ El dashboard (`dashboard/precios_combustibles.pbix`) tiene cuatro páginas y un 
 | Sistema PRICE de Osinergmin | Registro de precios de venta de combustibles de distribuidores mayoristas, establecimientos de venta al público, comercializadores de combustibles de aviación y de embarcaciones. Tres archivos Excel (`CL-Registro-precios-DMA-V-CCA-CCE-2026_*.xlsx`) | 01/01/2026 a 28/11/2026 |
 | BCRP (BCRPData), serie `PN01660XM` | Cotización del petróleo WTI, promedio mensual, en US$ por barril (`contexto_externo.xlsx`) | Enero a octubre de 2026 |
 
-Los archivos originales no se incluyen en el repositorio por su tamaño (más de 2,29 millones de registros). Para reproducir el análisis, descárgalos del sistema PRICE de Osinergmin: [(https://www.osinergmin.gob.pe/empresas/hidrocarburos/scop/documentos-scop)].
+Los archivos originales no se incluyen en el repositorio por su tamaño (más de 2,29 millones de registros). Para reproducir el análisis, descárgalos del sistema PRICE de Osinergmin: [enlace al portal].
 
 Cada fila del archivo de Osinergmin es un **registro de precio** de un establecimiento (actividad, RUC, ubicación, fecha, producto, precio en soles y unidad), no una foto mensual. Un mismo local aparece varias veces al mes.
 
@@ -86,6 +103,8 @@ Esquema en estrella:
 - **Hechos:** `Hechos_Nacional`, `Hechos_Depto`, `Contexto_Externo` (WTI).
 - Las relaciones son de uno a varios, con filtro en un solo sentido. Las dos tablas de hechos de precios no se relacionan entre sí.
 
+Medidas principales:
+
 ```DAX
 Precio Nacional =
 IF(HASONEVALUE(Dim_Producto[producto]), AVERAGE(Hechos_Nacional[precio_mediana]))
@@ -107,13 +126,11 @@ Los departamentos se muestran solo si tienen **al menos 30 establecimientos** re
 ├── scripts/
 │   └── limpieza_precios.py
 ├── data/
-│   ├── raw/                  (vacía: aquí se colocan los Excel de Osinergmin)
+│   ├── raw/                  (no se sube a GitHub: aquí se colocan los Excel de Osinergmin)
 │   └── processed/            (CSV agregados y contexto_externo.xlsx)
-├── dashboard/
-│   ├── precios_combustibles.pbix
-│   └── capturas/
-└── docs/
-    └── medidas_dax.md
+└── dashboard/
+    ├── precios_combustibles.pbix
+    └── capturas/
 ```
 
 ## Cómo reproducirlo
@@ -148,7 +165,7 @@ Python (pandas, openpyxl), Power BI (Power Query, DAX), Git y GitHub.
 
 **Carlos Bryan Avila Acosta**, bachiller en Ingeniería Petroquímica con experiencia en instalaciones de GLP y supervisión de agentes que operan con hidrocarburos; en formación en Business Intelligence and Analytics.
 
-- LinkedIn: Bryan Avila Acosta https://www.linkedin.com/in/bryan-avila-acosta-71a242186/
-- Correo: cbavilaa@gmail.com
+- LinkedIn: [tu perfil]
+- Correo: [tu correo]
 
 *Los datos pertenecen a Osinergmin y al BCRP; revisa sus condiciones de uso antes de redistribuirlos.*
