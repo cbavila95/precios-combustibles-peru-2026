@@ -1,0 +1,9 @@
+data/raw/*
+!data/raw/README.md
+data/processed/precios_limpios.csv.gz
+data/processed/precios_descartados_atipicos.csv
+*.xlsx
+!data/processed/contexto_externo.xlsx
+~$*
+.DS_Store
+__pycache__/

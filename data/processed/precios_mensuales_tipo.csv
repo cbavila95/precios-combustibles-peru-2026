@@ -1,0 +1,533 @@
+grupo_actividad,tipo_establecimiento,producto,unidad,mes,precio_mediana,precio_promedio,precio_p25,precio_p75,precio_min,precio_max,n_establecimientos
+Aviación,Otros,Otros,Galones,2026-01-01,14.11,14.11,14.11,14.11,14.11,14.11,1.0
+Aviación,Otros,Otros,Galones,2026-02-01,14.3,16.397,13.91,14.565,13.91,25.299999999999997,5.0
+Aviación,Otros,Otros,Galones,2026-03-01,17.29,17.29,17.29,17.29,17.29,17.29,1.0
+Aviación,Otros,Otros,Galones,2026-04-01,25.06,26.433,25.06,26.04,24.535,31.47,5.0
+Aviación,Otros,Otros,Galones,2026-05-01,22.25,23.589,22.25,22.65,20.455,30.340000000000003,5.0
+Aviación,Otros,Otros,Galones,2026-06-01,25.09,25.09,25.09,25.09,25.09,25.09,1.0
+Aviación,Otros,Otros,Galones,2026-07-01,17.695,20.192500000000003,17.5,20.387500000000003,17.5,27.880000000000003,4.0
+Aviación,Otros,Otros,Galones,2026-08-01,27.7875,27.824166666666667,22.200000000000003,30.033749999999998,20.37,39.88,6.0
+Aviación,Otros,Otros,Galones,2026-09-01,23.935000000000002,25.575000000000003,22.2375,28.835,22.14,31.3,6.0
+Aviación,Otros,Otros,Galones,2026-11-01,27.14,27.14,27.14,27.14,27.14,27.14,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,13.5,13.5,13.5,13.5,13.5,13.5,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,15.2,15.2,15.2,15.2,15.2,15.2,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,22.5,22.5,22.5,22.5,22.5,22.5,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,21.9,21.9,21.9,21.9,21.9,21.9,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,18.55,18.55,18.075000000000003,19.025,17.6,19.5,2.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,23.0,23.0,23.0,23.0,23.0,23.0,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,24.0,24.0,24.0,24.0,24.0,24.0,1.0
+Embarcaciones,Otros,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,24.125,24.125,23.7875,24.4625,23.45,24.8,2.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-01-01,11.79,11.916666666666666,11.1,12.67,10.41,13.55,3.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-02-01,12.475,12.475,12.265,12.684999999999999,12.055,12.895,2.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-03-01,18.8825,19.24375,18.731250000000003,19.395,18.54,20.67,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-04-01,18.16,18.22833333333333,18.060000000000002,18.362499999999997,17.96,18.564999999999998,3.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-05-01,17.31,16.84875,16.38,17.77875,14.61,18.165,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-06-01,15.51,15.44875,14.8525,16.10625,14.35,16.425,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-07-01,17.015,17.125,16.735,17.46,16.455,17.905,3.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-08-01,21.130000000000003,21.3625,20.53375,21.958750000000002,20.08,23.11,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-09-01,21.185,21.8025,20.75,22.2375,20.72,24.12,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-10-01,20.4425,20.56375,20.3,20.706249999999997,20.12,21.25,4.0
+Mayorista,Mayorista,Diésel B5 (alto azufre),Galones,2026-11-01,18.805,19.232,18.805,19.380000000000003,18.36,20.81,5.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,11.745000000000001,12.407659574468086,10.895,13.44125,10.149999999999999,17.35,94.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,11.77,12.611616161616162,11.094999999999999,13.752500000000001,10.155000000000001,18.29,99.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,17.69,18.305304347826084,16.06,19.765,11.809999999999999,26.56,115.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,21.545,21.642226890756305,19.6725,23.5275,15.7,27.41,119.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,20.2875,20.836754385964912,18.80875,22.34375,15.045,28.53,114.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,18.630000000000003,18.628368794326242,16.994999999999997,19.785,14.0,24.165,141.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,19.9675,19.63629464285714,17.02375,21.689999999999998,14.79,26.08,112.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,24.33,24.01977678571429,21.911250000000003,25.325,19.16,29.27,112.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,25.060000000000002,25.45234513274336,23.925,27.06,20.57,31.87,113.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,24.225,25.421736842105254,23.7275,27.84,20.435000000000002,31.875,95.0
+Mayorista,Mayorista,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,22.62,23.352394957983194,21.4925,26.012500000000003,18.45,30.76,119.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-01-01,10.844999999999999,11.826818181818183,10.6,12.585,10.15,16.05,55.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-02-01,11.735,12.712881355932206,11.5225,13.612499999999999,10.79,17.14,59.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-03-01,14.94,15.505671641791043,13.6625,16.509999999999998,11.475000000000001,22.67,67.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-04-01,18.155,18.41071428571428,16.5175,19.93375,11.95,25.03,70.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-05-01,18.865000000000002,18.86076923076923,16.78,19.76,11.95,27.22,65.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-06-01,16.27,16.215647058823524,15.120000000000001,16.78,11.309999999999999,23.285,85.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-07-01,16.22,16.374318181818182,14.219999999999999,17.21,11.38,25.18,66.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-08-01,18.9125,19.434609375,18.135,19.695,15.594999999999999,27.08,64.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-09-01,21.03,21.013333333333335,20.047500000000003,21.5075,1.33,29.17,66.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-10-01,21.16,21.94851851851852,20.45,22.2125,18.65,29.2,54.0
+Mayorista,Mayorista,Gasohol premium,Galones,2026-11-01,17.740000000000002,18.23007142857142,16.73,18.81,1.33,28.695,70.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-01-01,10.975000000000001,11.404113924050632,9.99,12.09,9.57,15.93,79.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-02-01,10.64,11.526543209876545,10.149999999999999,12.11,9.51,16.475,81.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-03-01,13.790000000000001,14.569010416666666,12.62,15.26875,10.295,23.615000000000002,96.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-04-01,17.314999999999998,17.714949999999998,15.68375,18.846249999999998,10.64,25.44,100.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-05-01,17.775,17.987010869565214,15.535,18.645,12.315,26.945,92.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-06-01,15.52,15.660635593220334,14.56625,16.044999999999998,10.82,23.015,118.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-07-01,15.94,16.169402173913046,13.51,16.782500000000002,11.2,24.88,92.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-08-01,18.6325,19.07483695652174,17.815,19.4925,14.695,26.91,92.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-09-01,20.185000000000002,20.602659574468085,19.19125,21.630000000000003,1.37,28.65,94.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-10-01,20.93,21.083141025641027,19.1425,21.99,16.95,27.99,78.0
+Mayorista,Mayorista,Gasohol regular,Galones,2026-11-01,16.655,17.52469696969697,15.63,18.5825,1.37,27.23,99.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-01-01,11.375,11.375,11.1525,11.5975,10.93,11.82,2.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-02-01,11.885,11.885,11.5825,12.1875,11.28,12.49,2.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-03-01,16.950000000000003,16.453333333333333,16.01,17.145000000000003,15.07,17.34,3.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-04-01,16.997500000000002,17.05,16.85875,17.18875,16.72,17.485,4.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-05-01,17.085,17.313333333333333,16.8325,17.68,16.58,18.275,3.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-06-01,14.309999999999999,14.309999999999999,14.0175,14.6025,13.725,14.895,2.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-07-01,14.2,14.2,13.84,14.56,13.48,14.92,2.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-08-01,16.25,16.215,15.71,16.7375,15.17,17.225,3.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-09-01,17.310000000000002,17.933333333333334,17.14,18.415,16.97,19.52,3.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-10-01,17.24,17.766666666666666,17.005,18.265,16.77,19.29,3.0
+Mayorista,Mayorista,Gasolina 84,Galones,2026-11-01,15.99,16.23333333333333,15.84,16.505,15.69,17.02,3.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-01-01,13.375,13.659523809523808,12.58,14.51,11.09,18.48,21.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-02-01,12.7,13.208076923076922,11.4925,13.99,10.72,20.02,26.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-03-01,16.0875,16.50638888888889,14.93875,17.442500000000003,12.88,23.95,36.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-04-01,19.12,19.38653846153846,17.1925,20.4675,13.65,27.64,26.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-05-01,19.71,20.086739130434783,17.674999999999997,20.865000000000002,14.62,29.74,23.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-06-01,16.7775,17.328125,15.91625,17.6825,12.23,25.9,24.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-07-01,16.94,18.486612903225804,16.02,21.215,11.61,27.485,31.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-08-01,19.42,19.936851851851856,18.64,20.3175,10.41,29.7,27.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-09-01,21.27,21.341562500000002,20.56,21.9225,1.38,32.205,32.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-10-01,21.79,22.03022727272727,21.15625,23.81875,1.38,31.96,22.0
+Mayorista,Mayorista,Gasolina premium,Galones,2026-11-01,18.2575,18.639464285714286,17.1825,19.1025,1.38,31.21,28.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-01-01,11.370000000000001,12.096666666666666,10.875,12.69,9.27,17.68,33.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-02-01,12.120000000000001,12.647432432432431,10.7,13.11,9.92,18.435000000000002,37.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-03-01,15.2725,15.864814814814817,13.92,17.005000000000003,11.69,24.08,54.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-04-01,19.12,19.10512820512821,16.8925,20.072499999999998,12.76,27.31,39.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-05-01,18.83,19.687763157894736,17.30125,20.2325,13.54,28.65,38.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-06-01,16.1825,17.161973684210523,15.62375,17.39,11.36,24.88,38.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-07-01,16.634999999999998,18.196304347826086,15.8775,23.10125,11.26,26.4,46.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-08-01,19.335,20.211341463414637,18.09,20.115000000000002,16.52,28.81,41.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-09-01,20.4425,21.15,19.7125,22.3175,1.43,30.765,50.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-10-01,21.515,22.028194444444445,19.5825,22.81125,17.2,29.83,36.0
+Mayorista,Mayorista,Gasolina regular,Galones,2026-11-01,17.049999999999997,18.113068181818182,15.915,19.205,1.43,29.145,44.0
+Mayorista,Mayorista,Otros,Galones,2026-01-01,11.29,11.589473684210526,9.9725,13.092500000000001,7.26,16.975,19.0
+Mayorista,Mayorista,Otros,Galones,2026-02-01,11.29,11.653749999999999,9.88,13.36,7.285,16.98,20.0
+Mayorista,Mayorista,Otros,Galones,2026-03-01,14.7575,15.671000000000001,13.11,18.78125,8.56,21.35,20.0
+Mayorista,Mayorista,Otros,Galones,2026-04-01,16.965,18.775526315789474,14.665,22.9125,13.84,27.37,19.0
+Mayorista,Mayorista,Otros,Galones,2026-05-01,16.955,18.542272727272728,15.352500000000001,22.763749999999998,7.11,29.14,22.0
+Mayorista,Mayorista,Otros,Galones,2026-06-01,15.530000000000001,16.338529411764707,13.89,19.93,7.11,28.945,17.0
+Mayorista,Mayorista,Otros,Galones,2026-07-01,15.325,16.670555555555556,13.682500000000001,19.11,7.11,29.04,18.0
+Mayorista,Mayorista,Otros,Galones,2026-08-01,16.98,18.417916666666667,15.322500000000002,24.837500000000002,7.11,28.71,12.0
+Mayorista,Mayorista,Otros,Galones,2026-09-01,18.689999999999998,20.951666666666668,17.165,27.5275,7.11,29.49,12.0
+Mayorista,Mayorista,Otros,Galones,2026-10-01,19.475,21.182083333333335,18.2225,26.11,7.11,30.04,12.0
+Mayorista,Mayorista,Otros,Galones,2026-11-01,18.88,19.79769230769231,16.23,24.84,7.11,29.43,13.0
+Otros,Otros,Otros,Galones,2026-06-01,8.02,8.02,8.02,8.02,8.02,8.02,1.0
+Otros,Otros,Otros,Galones,2026-08-01,8.2,8.2,8.2,8.2,8.2,8.2,1.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,14.865,15.280183486238531,13.99,16.49,12.89,20.79,218.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,14.89,15.373657407407407,13.99,16.69,12.99,19.990000000000002,216.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.49,20.70018907563025,19.79,21.28,16.99,25.99,238.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,23.69,23.799187500000002,22.99,24.49,21.69,27.99,240.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,22.99,23.208504098360656,22.08375,23.99,20.6,27.99,244.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,21.49,21.538016528925624,20.09,22.7375,18.98,26.99,242.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,20.98,21.31557613168724,20.16,22.39,18.49,24.99,243.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,23.99,24.047670682730928,23.39,24.689999999999998,21.79,26.49,249.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,24.99,25.101259842519685,24.49,25.865000000000002,22.98,27.29,254.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,25.39,25.486280487804876,24.79,25.99,23.29,28.49,246.0
+Venta al público,EE.SS. con GLP y GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,25.235,25.23463414634146,24.305,25.99,22.6,28.09,246.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-01-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-02-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-03-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-04-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-05-01,2.28,2.28,1.97,2.59,1.66,2.9,2.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-06-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-07-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-08-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-09-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-10-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNL vehicular,Kilogramos,2026-11-01,2.9,2.9,2.9,2.9,2.9,2.9,1.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-01-01,1.78,1.8354594594594595,1.69,1.89,1.505,2.85,185.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-02-01,1.79,1.8284594594594594,1.69,1.9,1.49,2.58,185.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-03-01,1.79,1.8532470119521913,1.73,1.9,1.51,2.96,251.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-04-01,1.79,1.8367928286852588,1.73,1.89,1.51,2.49,251.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-05-01,1.79,1.8370281124497994,1.73,1.89,1.51,2.86,249.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-06-01,1.79,1.8353024193548388,1.73,1.89,1.54,2.49,248.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-07-01,1.79,1.831468253968254,1.73,1.89,1.5,2.49,252.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-08-01,1.79,1.8309375,1.72,1.89,1.5,2.49,256.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-09-01,1.79,1.8402107279693487,1.73,1.9,1.5,2.59,261.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-10-01,1.79,1.8386220472440946,1.73,1.89,1.5,2.59,254.0
+Venta al público,EE.SS. con GLP y GNV,GNV,Metros Cúbicos,2026-11-01,1.79,1.8396274509803925,1.73,1.9,1.53,2.59,255.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-01-01,14.99,15.243812785388126,14.35,15.84,12.99,20.99,219.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-02-01,15.99,16.26443722943723,15.49,16.99,13.9,21.99,231.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-03-01,21.09,21.35809322033898,20.39,22.19,17.04,24.99,236.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-04-01,21.65,21.676533613445375,20.89,22.39,19.29,25.85,238.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-05-01,21.38,21.60198347107438,20.89,22.085,18.99,25.99,242.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-06-01,19.99,20.175165975103734,19.35,20.99,17.585,25.99,241.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-07-01,18.99,19.207942386831274,18.39,19.89,17.134999999999998,25.99,243.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-08-01,20.89,21.0762955465587,20.37,21.49,19.29,25.99,247.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-09-01,22.44,22.4796062992126,21.89,22.99,20.7,25.99,254.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-10-01,22.99,23.172822580645164,22.572499999999998,23.59,20.99,26.99,248.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol premium,Galones,2026-11-01,22.22,22.304757085020242,21.49,23.115000000000002,19.09,25.99,247.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-01-01,13.79,13.919932432432434,13.09,14.28,11.99,18.99,222.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-02-01,14.3,14.511115879828326,13.78,14.99,12.64,19.99,233.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-03-01,19.49,19.529562500000004,18.7975,20.29,14.7,22.99,240.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-04-01,19.99,20.138029045643155,19.49,20.59,18.3,24.49,241.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-05-01,19.99,20.160799180327867,19.58,20.5125,17.99,23.99,244.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-06-01,18.689999999999998,18.834506172839507,17.99,19.49,16.785,23.99,243.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-07-01,17.79,17.961905737704917,17.29,18.3225,16.29,23.99,244.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-08-01,19.65,19.78942,19.19,19.99,18.25,23.99,250.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-09-01,20.99,21.09494117647059,20.59,21.49,19.39,23.99,255.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-10-01,21.59,21.736204819277106,21.25,21.99,19.99,24.49,249.0
+Venta al público,EE.SS. con GLP y GNV,Gasohol regular,Galones,2026-11-01,20.79,20.832681451612903,19.99,21.6425,17.97,23.99,248.0
+Venta al público,EE.SS. con GLP y GNV,Gasolina premium,Galones,2026-03-01,21.89,21.851538461538464,20.735,22.89,18.99,24.99,39.0
+Venta al público,EE.SS. con GLP y GNV,Gasolina premium,Galones,2026-04-01,19.79,20.686666666666664,19.634999999999998,21.29,19.48,22.79,3.0
+Venta al público,EE.SS. con GLP y GNV,Gasolina regular,Galones,2026-03-01,19.925,19.7925,18.945,20.3475,17.69,21.99,40.0
+Venta al público,EE.SS. con GLP y GNV,Otros,Galones,2026-01-01,2.42,2.42,2.42,2.42,2.42,2.42,1.0
+Venta al público,EE.SS. con GLP y GNV,Otros,Galones,2026-02-01,2.42,2.42,2.42,2.42,2.42,2.42,1.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,16.29,16.29,14.79,17.59,13.79,19.99,33.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,16.29,16.430285714285713,15.190000000000001,17.39,13.79,19.99,35.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.985,21.13825,19.965,22.34,17.4,25.99,40.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,24.49,24.34216216216216,23.99,24.99,21.69,27.99,37.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,23.99,24.053333333333335,23.139999999999997,24.615,21.69,27.939999999999998,36.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,22.189999999999998,22.418289473684208,21.015,23.49,19.715,26.99,38.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,21.97,22.257894736842108,20.99,23.8875,18.99,25.99,38.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,24.58,24.6654054054054,23.84,25.49,22.29,26.79,37.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,25.49,25.598918918918915,24.89,26.29,23.9,27.3,37.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,25.985,26.10666666666667,25.24,26.99,23.99,27.99,36.0
+Venta al público,EE.SS. con GNV,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,25.814999999999998,25.849571428571426,25.335,26.689999999999998,23.6,27.99,35.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-01-01,3.0575,3.0575,3.03125,3.0837499999999998,3.005,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-03-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-04-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-05-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-06-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-07-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-08-01,3.11,3.11,3.11,3.11,3.11,3.11,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-09-01,3.21,3.21,3.21,3.21,3.21,3.21,2.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-10-01,3.09,3.0783333333333336,2.9924999999999997,3.195,2.89,3.21,6.0
+Venta al público,EE.SS. con GNV,GNL vehicular,Kilogramos,2026-11-01,3.21,3.21,3.21,3.21,3.21,3.21,2.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-01-01,1.75,1.8171212121212121,1.69,1.8,1.6,2.43,33.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-02-01,1.78,1.834074074074074,1.705,1.92,1.6,2.45,27.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-03-01,1.79,1.8782432432432437,1.73875,1.9475,1.6,2.5300000000000002,74.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-04-01,1.79,1.8977777777777776,1.72,1.97,1.56,2.5,45.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-05-01,1.79,1.8737499999999998,1.6975,2.0075,1.59,2.5,40.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-06-01,1.7850000000000001,1.879642857142857,1.7025,1.8824999999999998,1.57,2.5,42.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-07-01,1.79,1.8826190476190474,1.6925,2.0100000000000002,1.56,2.5,42.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-08-01,1.79,1.8773809523809522,1.705,1.8575000000000002,1.56,2.5,42.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-09-01,1.79,1.8816666666666666,1.7,1.93,1.58,2.59,45.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-10-01,1.79,1.8725,1.705,1.8575000000000002,1.59,2.59,46.0
+Venta al público,EE.SS. con GNV,GNV,Metros Cúbicos,2026-11-01,1.79,1.8914285714285715,1.72,1.8675000000000002,1.6,2.59,42.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-01-01,15.99,16.09078125,15.14,16.877499999999998,13.49,18.39,32.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-02-01,16.64,16.792285714285715,16.14,17.59,13.99,19.99,35.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-03-01,21.119999999999997,21.47128205128205,20.54,21.99,17.89,24.99,39.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-04-01,22.54,22.618749999999995,21.665,23.06,19.275,26.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-05-01,22.49,22.628571428571426,21.775,23.215,19.99,27.439999999999998,35.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-06-01,20.8,21.292972972972972,20.24,21.99,17.99,26.99,37.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-07-01,19.79,20.172702702702704,19.189999999999998,20.69,17.69,25.99,37.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-08-01,21.439999999999998,21.62916666666667,20.865000000000002,22.104999999999997,19.49,25.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-09-01,22.99,22.999166666666664,22.49,23.49,21.45,26.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-10-01,23.55,23.899714285714282,22.99,24.655,21.29,27.95,35.0
+Venta al público,EE.SS. con GNV,Gasohol premium,Galones,2026-11-01,23.302500000000002,23.18985294117647,22.285,23.815,20.69,27.95,34.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-01-01,14.29,14.61984375,13.832500000000001,15.14,12.69,19.99,32.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-02-01,14.99,15.122777777777777,14.14,15.7525,12.99,19.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-03-01,19.68,19.399487179487178,18.39,20.49,15.49,22.99,39.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-04-01,20.49,20.783194444444447,19.99,21.49,18.325,24.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-05-01,20.5,20.81142857142857,20.134999999999998,21.04,18.99,25.89,35.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-06-01,19.19,19.59,18.59,20.24,16.99,25.89,37.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-07-01,18.39,18.714594594594598,17.85,19.29,16.69,23.99,37.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-08-01,19.97,20.1375,19.59,20.54,18.49,23.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-09-01,21.355000000000004,21.434999999999995,20.880000000000003,21.8475,20.0,24.99,36.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-10-01,22.05,22.21457142857143,21.69,22.59,20.49,24.99,35.0
+Venta al público,EE.SS. con GNV,Gasohol regular,Galones,2026-11-01,21.34,21.370882352941177,20.615000000000002,22.0875,19.59,24.99,34.0
+Venta al público,EE.SS. con GNV,Gasolina premium,Galones,2026-03-01,21.99,22.09,21.689999999999998,23.415,19.09,23.99,6.0
+Venta al público,EE.SS. con GNV,Gasolina regular,Galones,2026-03-01,20.39,19.653333333333336,18.990000000000002,20.685000000000002,17.59,20.98,3.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-01-01,12.38,12.635263157894737,12.195,12.995000000000001,11.89,14.25,19.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-02-01,12.89,12.976764705882353,12.58,13.41,12.19,14.0,17.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-03-01,17.09,17.74,16.490000000000002,19.375,15.74,19.99,19.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-04-01,20.05,20.27,19.39,20.5,18.95,23.5,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-05-01,19.39,20.116315789473685,18.8,21.225,18.3,23.5,19.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-06-01,17.869999999999997,18.45388888888889,17.013749999999998,18.455,16.0,22.99,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-07-01,18.994999999999997,19.30277777777778,18.5125,19.685,17.15,22.0,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-08-01,22.814999999999998,22.935,22.3925,23.5675,21.45,25.0,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-09-01,22.345,22.65555555555555,21.835,23.3725,21.5,25.0,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-10-01,22.4725,22.620833333333334,21.4925,23.635,20.8,25.0,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 (alto azufre),Galones,2026-11-01,21.685000000000002,22.04222222222222,21.085,23.064999999999998,19.5,24.5,18.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,14.29,14.559623076923076,13.78,15.0,12.39,21.19,1300.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,14.29,14.583837209302324,13.79,14.99,9.59,21.19,1333.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.49,20.453743055555556,19.49,21.3825,13.29,25.99,1440.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,23.47,23.649269311064717,22.89,24.3,21.15,27.99,1437.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,22.66,22.907761970853574,21.99,23.59,20.09,28.99,1441.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,20.5,20.936566011235957,19.9,21.605,18.25,27.99,1424.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,20.79,21.05003448275862,19.99,21.8,17.81,28.99,1450.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,24.09,24.283354123354126,23.48,24.99,21.49,28.99,1443.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,25.2,25.297578659370725,24.5,25.99,22.0,29.99,1462.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,25.3,25.497723214285713,24.65,26.0,23.29,29.99,1456.0
+Venta al público,EE.SS. con gasocentro GLP,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,24.8,24.989679618268575,23.99,25.7,22.3,29.99,1467.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-01-01,14.79,15.013666666666667,14.137500000000001,15.692499999999999,12.29,20.99,1260.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-02-01,15.45,15.66581203007519,14.825,16.29,12.69,22.99,1330.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-03-01,19.99,20.16624731951394,18.99,21.09,13.79,25.99,1399.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-04-01,21.6,21.672779770444766,20.89,22.4,18.87,26.39,1394.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-05-01,21.585,21.66555634807418,20.87625,22.37125,18.69,26.189999999999998,1402.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-06-01,19.99,20.203447406340057,19.2475,20.971249999999998,17.25,26.99,1388.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-07-01,19.22,19.462200990799715,18.58,19.99,16.8,26.99,1413.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-08-01,21.2,21.437836879432627,20.69,21.99,18.19,26.99,1410.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-09-01,22.7,22.774438202247193,21.99,23.49,18.77,27.59,1424.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-10-01,23.39,23.44027856135402,22.5925,24.0,20.89,28.63,1418.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol premium,Galones,2026-11-01,22.49,22.511214985994396,21.49,23.49,18.84,27.99,1428.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-01-01,13.69,13.821967665615142,13.05,14.39,11.59,19.99,1268.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-02-01,13.9,14.130525920360627,13.4,14.69,11.79,20.14,1331.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-03-01,18.49,18.447295486600847,17.4825,19.4,12.99,23.49,1418.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-04-01,19.99,20.188127644569818,19.49,20.7,17.88,24.99,1418.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-05-01,19.99,20.23871659634318,19.5,20.8,17.8,25.29,1422.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-06-01,18.65,18.761574271499647,17.95,19.35,16.17,24.89,1407.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-07-01,17.99,18.17667946927374,17.35,18.77,15.95,26.0,1432.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-08-01,19.99,20.21793067226891,19.58,20.79,17.29,24.89,1428.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-09-01,21.46,21.496746196403873,20.85,22.0,18.19,25.79,1446.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-10-01,21.97,22.026283830673144,21.38,22.6,19.68,26.89,1441.0
+Venta al público,EE.SS. con gasocentro GLP,Gasohol regular,Galones,2026-11-01,20.89,20.930113793103448,19.99,21.8,16.59,25.79,1450.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-01-01,12.7,12.699999999999998,12.7,12.7,12.7,12.7,3.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-02-01,13.0,13.0,13.0,13.0,13.0,13.0,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-03-01,16.25,16.25,15.625,16.875,15.0,17.5,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-04-01,19.0,19.0,19.0,19.0,19.0,19.0,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-05-01,17.8,17.8,17.8,17.8,17.8,17.8,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-06-01,15.0,15.0,15.0,15.0,15.0,15.0,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-07-01,15.25,15.25,15.125,15.375,15.0,15.5,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-08-01,16.6,16.6,16.55,16.65,16.5,16.7,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-09-01,17.4,17.4,17.35,17.45,17.3,17.5,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-10-01,18.5,18.5,18.5,18.5,18.5,18.5,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina 84,Galones,2026-11-01,17.9,17.9,17.8,18.0,17.7,18.1,2.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-01-01,16.45,16.951249999999998,16.2,17.15,14.74,21.85,16.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-02-01,16.5,17.13764705882353,16.2,18.0,14.29,21.85,17.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-03-01,20.215,20.29070652173913,19.345,21.29,16.5,24.09,184.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-04-01,21.95,22.01833333333333,21.415,22.845,20.0,24.6,39.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-05-01,23.395,23.018076923076926,22.75,23.5,19.0,25.0,13.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-06-01,21.5,21.56923076923077,21.4,22.1,19.8,22.8,13.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-07-01,20.95,20.633333333333336,20.0,21.0,19.5,21.9,12.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-08-01,22.5,22.42833333333333,21.9975,22.6,21.8,23.6,12.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-09-01,23.75,23.836666666666662,23.375,24.25,22.8,25.6,12.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-10-01,24.5,24.608333333333334,24.362499999999997,24.7625,24.0,26.0,12.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina premium,Galones,2026-11-01,23.445,23.549166666666668,23.0,24.075,22.3,24.95,12.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-01-01,13.995000000000001,14.225735294117648,13.7,14.9375,12.3,18.9,34.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-02-01,14.1,14.346764705882354,13.7575,14.649999999999999,13.0,18.9,34.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-03-01,18.880000000000003,18.725754716981132,18.0,19.49,14.95,22.94,212.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-04-01,20.244999999999997,20.11625,19.13875,20.8375,17.65,24.5,60.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-05-01,20.8,20.438378378378378,18.95,22.0,17.82,23.3,37.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-06-01,18.575,18.448529411764707,16.835,19.612499999999997,15.4,22.5,34.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-07-01,18.5,18.263857142857145,16.78,19.25,15.35,23.0,35.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-08-01,20.5,20.454,19.435000000000002,21.174999999999997,18.39,24.0,35.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-09-01,22.0,21.50942857142857,19.99,22.5,18.65,25.3,35.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-10-01,22.5,21.928428571428572,20.442500000000003,23.375,18.2,25.3,35.0
+Venta al público,EE.SS. con gasocentro GLP,Gasolina regular,Galones,2026-11-01,20.99,20.38457142857143,18.744999999999997,21.75,16.65,23.95,35.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-01-01,12.525,12.988311111111111,12.2,13.54,11.5,18.0,225.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-02-01,12.89,13.250869565217393,12.5,13.75,11.8,18.0,253.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-03-01,17.5,17.959540441176472,16.5,19.3,12.2,25.8,272.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-04-01,20.49,20.758115384615387,19.5,21.65,17.1,26.0,260.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-05-01,19.5,20.004719101123598,18.8,20.75,16.88,25.8,267.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-06-01,17.8,18.44515094339623,17.0,19.5,15.6,25.8,265.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-07-01,18.799999999999997,19.059534050179213,18.05,20.0,14.6,25.5,279.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-08-01,22.99,23.08238095238095,22.25,23.99,15.0,29.5,273.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-09-01,22.9,23.129859154929573,22.0,24.0225,15.0,29.5,284.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-10-01,22.7,22.956241007194244,21.6,24.28,15.0,29.5,278.0
+Venta al público,Estación de servicio / grifo,Diésel B5 (alto azufre),Galones,2026-11-01,22.2,22.583039568345324,21.39625,23.835,15.0,29.5,278.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,14.6,14.894760683760685,13.99,15.5,11.0,21.85,2925.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,14.6,14.869259067357515,13.99,15.5,11.0,21.79,2895.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.49,20.58892326732673,19.5,21.69,12.5,28.49,3232.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,24.1,24.20956365342509,23.35,24.990000000000002,15.0,30.0,3197.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,23.0,23.259157779171897,22.3,24.0,13.8,30.0,3188.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,21.3,21.5256480324797,20.29,22.5,14.6,28.99,3202.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,21.5,21.735051987767584,20.6,22.59,15.5,31.99,3270.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,24.9,24.974335268948654,23.99,25.9,16.8,33.0,3272.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,25.84,25.897066443157573,24.99,26.6,15.59,32.49,3281.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,25.99,26.113140734000606,25.19,26.99,15.49,33.99,3297.0
+Venta al público,Estación de servicio / grifo,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,25.2,25.409897000908817,24.37,26.4,18.5,33.99,3301.0
+Venta al público,Estación de servicio / grifo,GNV,Galones,2026-03-01,1.83,1.83,1.83,1.83,1.83,1.83,1.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-01-01,15.09,15.429492278895646,14.4,16.2,11.98,21.99,2137.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-02-01,15.5,15.81149680073126,14.837499999999999,16.5,12.59,23.75,2188.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-03-01,20.0,20.171372968349015,18.99,21.39,13.98,27.0,2338.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-04-01,22.1,22.231045941123995,21.299999999999997,22.99,16.0,27.0,2242.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-05-01,21.99,22.105921985815602,21.09,22.99,14.5,27.439999999999998,2256.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-06-01,20.5,20.78198861147613,19.59,21.85,15.8,26.99,2283.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-07-01,19.89,20.073303186907836,18.97,20.9,16.9,26.99,2322.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-08-01,21.725,21.92350407201029,20.99,22.57,18.0,28.99,2333.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-09-01,22.9,23.036061776061775,22.09,23.8,16.99,28.99,2331.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-10-01,23.69,23.82150959488273,22.99,24.5,14.5,28.8,2345.0
+Venta al público,Estación de servicio / grifo,Gasohol premium,Galones,2026-11-01,22.765,22.792160441426148,21.63625,23.9,18.0,28.49,2356.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-01-01,14.09,14.352649043869516,13.445,14.99,11.49,20.49,2667.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-02-01,14.2,14.474756142963518,13.55,15.0,10.0,20.49,2686.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-03-01,18.89,18.78631767109295,17.59,19.99,13.17,27.49,2937.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-04-01,20.79,20.91925983436853,19.99,21.785,14.0,28.99,2898.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-05-01,20.69,20.816477076870044,19.99,21.5,13.6,25.89,2901.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-06-01,19.25,19.477196085164834,18.49,20.25,14.5,25.89,2912.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-07-01,18.7,18.88590450571621,17.9,19.6,14.99,25.89,2974.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-08-01,20.65,20.81555387713998,19.99,21.5,13.19,25.89,2979.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-09-01,21.8,21.91320817968488,21.0,22.65,14.89,26.89,2983.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-10-01,22.5,22.623173782521683,21.89,23.3,14.79,27.9,2998.0
+Venta al público,Estación de servicio / grifo,Gasohol regular,Galones,2026-11-01,21.28,21.359958361092605,20.221249999999998,22.35,13.25,26.89,3002.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-01-01,14.3,14.35814432989691,13.6,14.9,12.0,20.0,97.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-02-01,14.795,14.7865625,14.0,15.59,12.2,19.8,112.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-03-01,18.0,18.02056,16.4,19.0,13.2,25.7,125.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-04-01,20.1475,20.356583333333333,19.3,21.0125,18.11,26.0,120.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-05-01,19.5,19.586707317073174,18.545,20.47,14.5,25.7,123.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-06-01,17.299999999999997,17.391280991735538,16.5,18.0,14.5,22.99,121.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-07-01,17.25,17.4452734375,16.4375,18.19,13.9,22.99,128.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-08-01,19.3,19.055751879699248,18.1,19.8,16.1,22.99,133.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-09-01,19.735,19.9355223880597,18.99,20.665,17.0,26.0,134.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-10-01,19.9,20.358320610687024,19.045,21.415,17.5,26.99,131.0
+Venta al público,Estación de servicio / grifo,Gasolina 84,Galones,2026-11-01,19.39,19.879022556390975,18.49,21.0,17.0,26.0,133.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-01-01,17.3,17.524513274336282,16.55,18.0,14.29,25.0,113.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-02-01,17.0,17.454727272727276,16.7,18.0,15.5,21.5,110.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-03-01,20.9,20.912415902140676,19.8825,21.99,16.0,28.0,327.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-04-01,23.0,23.43598484848485,22.5,24.5,17.0,29.0,132.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-05-01,23.6,24.04950495049505,23.1,25.0,22.0,28.0,101.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-06-01,22.4,22.52431372549019,21.496249999999996,23.5,20.0,28.0,102.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-07-01,21.05,21.696792452830184,20.5,22.6875,19.3,28.0,106.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-08-01,23.1,23.57714285714286,22.5,24.3,21.5,28.0,105.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-09-01,24.5,24.63597345132743,23.8,25.5,20.8,28.5,113.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-10-01,25.7,25.817452830188685,24.75,26.7725,23.9,30.0,106.0
+Venta al público,Estación de servicio / grifo,Gasolina premium,Galones,2026-11-01,24.5,24.654519230769232,23.5,25.5625,22.1,30.0,104.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-01-01,15.0,15.022398648648648,13.8,16.0,11.5,22.0,444.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-02-01,15.0,15.045330490405117,13.99,15.940000000000001,11.5,20.8,469.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-03-01,18.99,19.111673076923076,17.69,20.442500000000003,10.99,26.7,780.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-04-01,21.195,21.539824074074076,19.515,23.118750000000002,15.5,30.0,540.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-05-01,21.395,21.29107421875,18.9975,23.0,16.3,30.0,512.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-06-01,19.5,19.553120078740157,17.12,22.0,14.7,28.0,508.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-07-01,19.0,19.278251417769376,16.99,21.5,14.5,28.5,529.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-08-01,21.225,21.60965250965251,19.7,23.3,16.0,31.0,518.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-09-01,22.5,22.39522935779817,20.2,24.0,14.9,32.0,545.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-10-01,23.1,22.85409961685824,20.4,24.9975,16.0,32.0,522.0
+Venta al público,Estación de servicio / grifo,Gasolina regular,Galones,2026-11-01,21.8,21.655934489402696,19.35,23.994999999999997,16.0,29.0,519.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-01-01,13.5,13.549435483870969,12.5875,14.0,8.0,17.0,62.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-02-01,13.53,13.567384615384617,12.7,14.2,8.0,17.0,65.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-03-01,18.0,18.077228915662648,16.5,19.75,13.0,23.5,83.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-04-01,21.0,21.208028169014085,20.0,22.0,14.0,26.5,71.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-05-01,20.4,20.427037037037035,19.3,21.0,13.0,24.5,81.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-06-01,19.0,19.317222222222224,18.0,21.0,13.3,24.0,81.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-07-01,19.4,19.53680412371134,18.06,21.0,13.3,25.0,97.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-08-01,23.0,22.691632653061227,22.0,24.0,15.0,29.0,98.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-09-01,23.3,23.08204081632653,22.0,24.0,15.0,30.0,98.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-10-01,23.5,23.202553191489372,22.0,24.375,15.0,31.0,94.0
+Venta al público,Grifo flotante,Diésel B5 (alto azufre),Galones,2026-11-01,23.0,23.005161290322587,22.0,24.0,15.0,31.0,93.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,15.45,15.515,14.5,16.3,14.0,17.5,20.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,14.99,15.22,14.5,15.5,14.0,17.5,17.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.325,19.600454545454543,18.625,21.425,14.5,23.0,22.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,23.4,23.233636363636364,22.1625,24.875,15.5,26.5,22.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,23.1,23.12653846153846,22.3625,24.15,15.5,26.1,26.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,22.1,21.63869565217391,20.6,23.0,15.0,25.2,23.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,21.0,21.256774193548388,19.9,22.5,15.5,26.4,31.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,25.0,25.04,23.875,26.3,15.5,33.0,28.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,25.5,25.378387096774194,25.0,27.0,15.5,28.5,31.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,25.775,25.637647058823532,25.0,27.0,15.5,28.5,34.0
+Venta al público,Grifo flotante,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,25.25,25.150689655172414,24.5,26.5,15.5,28.0,29.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-01-01,16.0,16.0,16.0,16.0,16.0,16.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-02-01,16.0,16.0,16.0,16.0,16.0,16.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-03-01,24.0,24.0,24.0,24.0,24.0,24.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-04-01,25.0,25.0,25.0,25.0,25.0,25.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-05-01,23.5,23.5,23.5,23.5,23.5,23.5,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-06-01,23.0,23.0,23.0,23.0,23.0,23.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-07-01,21.0,21.0,21.0,21.0,21.0,21.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-08-01,24.0,24.0,24.0,24.0,24.0,24.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-09-01,25.0,25.0,25.0,25.0,25.0,25.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-10-01,26.0,26.0,26.0,26.0,26.0,26.0,1.0
+Venta al público,Grifo flotante,Gasohol premium,Galones,2026-11-01,26.0,26.0,26.0,26.0,26.0,26.0,1.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-01-01,15.0,14.766666666666666,14.65,15.0,14.3,15.0,3.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-02-01,15.0,14.825,14.825,15.0,14.3,15.0,4.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-03-01,18.0,18.8,17.95,19.25,17.9,20.5,3.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-04-01,21.625,21.0875,20.6875,22.025,19.0,22.1,4.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-05-01,21.0,21.14,20.7,22.0,20.0,22.0,5.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-06-01,20.25,20.03,19.4,20.5,19.0,21.0,5.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-07-01,19.0,19.41,19.0,20.0,18.8,20.25,5.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-08-01,22.0,21.22,20.6,22.0,19.0,22.5,5.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-09-01,22.75,22.150000000000002,21.674999999999997,23.0,19.0,24.0,6.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-10-01,23.0,23.28,22.9,24.0,22.5,24.0,5.0
+Venta al público,Grifo flotante,Gasohol regular,Galones,2026-11-01,21.75,21.650000000000002,21.5,22.4,19.0,23.0,7.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-01-01,14.5,14.883111111111111,14.0,15.01,13.0,19.0,45.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-02-01,15.0,14.892142857142858,14.0,15.0,13.0,18.0,42.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-03-01,18.0,17.71532258064516,16.424999999999997,18.945,13.5,23.0,62.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-04-01,20.2,20.436470588235295,19.625,21.0,16.0,25.5,51.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-05-01,19.775,19.704919354838708,18.85,21.0,14.5,23.5,62.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-06-01,18.0,18.286333333333335,16.79,19.2575,14.7,23.0,60.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-07-01,18.0,17.986666666666665,16.7925,19.0,15.0,23.0,72.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-08-01,19.0,19.155555555555555,18.0,20.0,15.6,23.0,72.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-09-01,20.0,19.921066666666665,19.0,21.0,15.6,24.0,75.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-10-01,20.0,20.161,19.2125,21.65,15.6,25.0,70.0
+Venta al público,Grifo flotante,Gasolina 84,Galones,2026-11-01,20.0,19.806891891891894,18.725,20.775,15.6,25.0,74.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-01-01,17.0,17.0,17.0,17.0,17.0,17.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-02-01,17.0,17.0,17.0,17.0,17.0,17.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-03-01,19.0,19.0,19.0,19.0,19.0,19.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-04-01,23.0,23.0,23.0,23.0,23.0,23.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-06-01,22.0,22.0,22.0,22.0,22.0,22.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-07-01,22.0,22.0,22.0,22.0,22.0,22.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-08-01,23.0,23.0,23.0,23.0,23.0,23.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-09-01,24.0,24.0,24.0,24.0,24.0,24.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-10-01,26.0,26.0,26.0,26.0,26.0,26.0,1.0
+Venta al público,Grifo flotante,Gasolina premium,Galones,2026-11-01,23.0,23.0,23.0,23.0,23.0,23.0,1.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-01-01,15.0,14.907,13.275,16.0,12.9,18.5,40.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-02-01,15.0,14.80142857142857,13.625,15.975,12.9,18.5,42.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-03-01,18.6,18.7325,16.349999999999998,20.625,15.0,26.0,52.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-04-01,20.64,20.735434782608696,18.75,21.875,16.0,26.25,46.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-05-01,20.0,20.575,18.7,22.5,18.0,24.0,48.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-06-01,19.0,19.220454545454544,16.5,21.0,15.6,24.0,44.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-07-01,19.0,19.068333333333335,16.8,20.375,15.5,24.0,54.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-08-01,21.0,21.29703703703704,19.150000000000002,22.5,12.89,28.0,54.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-09-01,22.5,22.13290909090909,19.75,23.9,18.0,27.0,55.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-10-01,22.0,21.89075471698113,19.5,23.0,18.55,27.0,53.0
+Venta al público,Grifo flotante,Gasolina regular,Galones,2026-11-01,22.0,21.381521739130434,18.650000000000002,22.875,17.3,26.0,46.0
+Venta al público,Grifo flotante,Otros,Galones,2026-06-01,18.0,18.0,18.0,18.0,18.0,18.0,1.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-01-01,12.65,13.1375,11.975,13.5,11.9,16.0,8.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-02-01,12.5,13.1625,12.225000000000001,13.5,12.0,16.0,8.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-03-01,18.0,17.766666666666666,16.25,19.5,13.0,23.9,18.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-04-01,20.7,20.6375,20.0,21.174999999999997,16.0,24.8,8.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-05-01,17.35,16.887500000000003,13.8,19.15,12.0,22.0,8.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-06-01,18.049999999999997,17.727777777777774,17.4,20.0,12.0,21.5,9.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-07-01,20.0,19.55263157894737,19.25,20.75,14.0,22.0,19.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-08-01,22.0,21.876470588235293,22.0,23.0,14.0,25.3,17.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-09-01,22.3,22.549999999999997,22.0,24.0,14.0,25.3,18.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-10-01,22.15,22.37777777777778,22.0,24.0,14.0,25.25,18.0
+Venta al público,Grifo rural,Diésel B5 (alto azufre),Galones,2026-11-01,22.0,22.935294117647057,22.0,24.0,21.0,25.0,17.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-01-01,15.2,15.259,14.5,15.8,14.0,17.0,25.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-02-01,15.5,15.50952380952381,15.0,16.0,14.0,18.0,21.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-03-01,20.25,20.685531914893616,19.45,22.0,16.0,25.0,47.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-04-01,24.0,24.263333333333335,23.5,25.0,20.0,27.0,36.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-05-01,23.5,23.462285714285716,22.869999999999997,24.125,20.0,26.5,35.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-06-01,22.15,21.959714285714284,21.05,23.0,15.0,25.5,35.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-07-01,21.95,21.72467741935484,21.0,22.8725,19.0,25.0,31.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-08-01,25.0,24.994999999999997,24.5,26.075000000000003,16.0,27.5,38.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-09-01,26.35,26.11861111111111,25.5,27.0,21.0,28.0,36.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-10-01,26.25,26.0605,25.4,27.0,21.0,28.5,30.0
+Venta al público,Grifo rural,Diésel B5 S-50 (bajo azufre),Galones,2026-11-01,26.0,25.94467741935484,25.345,26.775,24.0,28.0,31.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-01-01,15.5,15.5,15.25,15.75,15.0,16.0,2.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-02-01,16.0,15.833333333333334,15.5,16.25,15.0,16.5,3.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-03-01,18.9,19.266666666666666,17.8,21.125,16.5,22.0,6.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-04-01,23.0,22.625,22.0,23.0,21.5,23.5,8.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-05-01,22.75,22.375,22.125,23.0,21.0,23.0,4.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-06-01,20.75,21.05,20.5,21.0,20.0,23.0,5.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-07-01,19.5,20.0,19.0,21.0,19.0,21.5,5.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-08-01,23.0,22.05,21.75,23.0,19.0,23.5,5.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-09-01,23.5,23.833333333333332,23.5,24.25,23.0,25.0,6.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-10-01,23.25,23.25,23.25,23.25,23.25,23.25,1.0
+Venta al público,Grifo rural,Gasohol premium,Galones,2026-11-01,22.5,22.583333333333332,21.875,23.25,21.25,24.0,3.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-01-01,15.0,14.99923076923077,14.0,15.5,13.5,16.7,13.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-02-01,15.125,15.388571428571428,14.625,15.9975,14.0,18.0,14.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-03-01,19.0,18.85086206896552,16.95,20.7,15.5,23.0,29.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-04-01,21.25,21.318181818181817,20.75,22.0,19.5,24.0,22.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-05-01,21.0,21.140434782608697,20.25,21.994999999999997,18.0,24.0,23.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-06-01,20.0,20.11571428571429,20.0,20.48,18.6,22.0,21.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-07-01,19.925,19.3505,18.375,20.0,17.99,21.4,20.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-08-01,21.5,21.145599999999998,20.75,22.0,16.0,23.0,25.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-09-01,22.5,22.418541666666666,21.5,23.03625,20.3,24.5,24.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-10-01,23.0,23.166111111111107,22.424999999999997,23.917499999999997,21.0,25.7,18.0
+Venta al público,Grifo rural,Gasohol regular,Galones,2026-11-01,22.4,22.15690476190476,21.5,22.9,20.25,23.8,21.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-01-01,14.5,14.5,13.75,15.25,13.0,16.0,2.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-02-01,14.5,14.5,13.75,15.25,13.0,16.0,2.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-03-01,17.0,17.75,15.25,19.5,13.0,24.0,4.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-04-01,19.5,20.166666666666668,17.75,22.25,16.0,25.0,3.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-05-01,15.75,16.25,15.125,16.875,14.0,19.5,4.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-06-01,17.75,17.25,16.625,18.375,14.0,19.5,4.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-07-01,16.5,16.833333333333332,16.0,17.75,14.0,20.0,6.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-08-01,20.0,18.15,16.0,20.35,14.0,20.4,5.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-09-01,17.0,18.34,17.0,21.2,14.0,22.5,5.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-10-01,17.0,18.7,17.0,22.5,14.0,23.0,5.0
+Venta al público,Grifo rural,Gasolina 84,Galones,2026-11-01,22.0,21.166666666666668,20.25,22.5,18.5,23.0,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-01-01,18.0,18.0,18.0,18.0,18.0,18.0,1.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-02-01,16.0,16.0,16.0,16.0,16.0,16.0,1.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-03-01,21.0,20.833333333333332,20.25,21.5,19.5,22.0,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-04-01,23.5,23.5,23.25,23.75,23.0,24.0,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-05-01,24.0,24.166666666666668,24.0,24.25,24.0,24.5,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-06-01,22.0,22.333333333333332,22.0,22.5,22.0,23.0,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-07-01,22.25,22.25,22.125,22.375,22.0,22.5,2.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-08-01,24.0,24.0,24.0,24.0,24.0,24.0,2.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-09-01,25.0,24.333333333333332,23.5,25.5,22.0,26.0,3.0
+Venta al público,Grifo rural,Gasolina premium,Galones,2026-11-01,24.0,24.0,24.0,24.0,24.0,24.0,1.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-01-01,15.0,14.654545454545456,13.45,16.0,12.4,16.5,11.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-02-01,14.5,14.65,13.225000000000001,16.0,12.7,17.0,12.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-03-01,19.0,19.12934210526316,17.9925,20.0,14.6,22.924999999999997,38.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-04-01,22.0,21.518571428571427,20.0,22.5,19.0,26.25,21.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-05-01,22.0,20.846,20.0,22.5,13.3,25.0,15.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-06-01,20.25,19.841111111111115,19.1225,21.0,13.3,24.25,18.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-07-01,20.0,20.1796,19.0,21.0,17.0,22.0,25.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-08-01,21.0,21.174615384615382,20.0,22.0,17.9,24.0,26.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-09-01,22.5,21.922727272727272,20.0,23.75,17.9,26.0,22.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-10-01,22.0,21.89090909090909,20.0,23.0,17.9,26.5,22.0
+Venta al público,Grifo rural,Gasolina regular,Galones,2026-11-01,22.5,21.82608695652174,20.0,23.0,17.5,25.0,23.0

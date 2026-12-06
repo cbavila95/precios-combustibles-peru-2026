@@ -1,0 +1,6 @@
+control,filas
+Filas leídas,2295724
+Duplicados exactos eliminados,54
+Precios <= 0 eliminados,0
+Precios atípicos (<60% o >150% de la mediana) eliminados,2713
+Filas finales,2292957
