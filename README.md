@@ -62,7 +62,7 @@ El dashboard (`dashboard/precios_combustibles.pbix`) tiene cuatro páginas y un 
 | Sistema PRICE de Osinergmin | Registro de precios de venta de combustibles de distribuidores mayoristas, establecimientos de venta al público, comercializadores de combustibles de aviación y de embarcaciones. Tres archivos Excel (`CL-Registro-precios-DMA-V-CCA-CCE-2026_*.xlsx`) | 01/01/2026 a 28/11/2026 |
 | BCRP (BCRPData), serie `PN01660XM` | Cotización del petróleo WTI, promedio mensual, en US$ por barril (`contexto_externo.xlsx`) | Enero a octubre de 2026 |
 
-Los archivos originales no se incluyen en el repositorio por su tamaño (más de 2,29 millones de registros). Para reproducir el análisis, descárgalos del sistema PRICE de Osinergmin: [enlace al portal].
+Los archivos originales no se incluyen en el repositorio por su tamaño (más de 2,29 millones de registros). Para reproducir el análisis, descárgalos del sistema PRICE de Osinergmin: https://www.osinergmin.gob.pe/empresas/hidrocarburos/scop/documentos-scop.
 
 Cada fila del archivo de Osinergmin es un **registro de precio** de un establecimiento (actividad, RUC, ubicación, fecha, producto, precio en soles y unidad), no una foto mensual. Un mismo local aparece varias veces al mes.
 
@@ -165,7 +165,7 @@ Python (pandas, openpyxl), Power BI (Power Query, DAX), Git y GitHub.
 
 **Carlos Bryan Avila Acosta**, bachiller en Ingeniería Petroquímica con experiencia en instalaciones de GLP y supervisión de agentes que operan con hidrocarburos; en formación en Business Intelligence and Analytics.
 
-- LinkedIn: [tu perfil]
-- Correo: [tu correo]
+- LinkedIn: (https://www.linkedin.com/in/bryan-avila-acosta-71a242186/)
+- Correo: cbavilaa@gmail.com
 
 *Los datos pertenecen a Osinergmin y al BCRP; revisa sus condiciones de uso antes de redistribuirlos.*
